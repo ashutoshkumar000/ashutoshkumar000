@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ashutosh%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Front-End%20Engineering%20Lead%20%7C%20Architect%20%7C%20Mentor&descAlignY=58&descSize=18" width="100%" alt="Ashutosh Kumar, Front-End Engineering Lead" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ashutosh%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Engineering%20Lead%20%7C%20Architect%20%7C%20Mentor&descAlignY=58&descSize=18" width="100%" alt="Ashutosh Kumar, Engineering Lead" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=650&lines=23%2B+years+building+software;8%2B+years+leading+engineering+teams;React+%7C+Next.js+%7C+Vue+%7C+TypeScript;Micro-frontends+%7C+Design+Systems;AI-assisted+%26+agentic+engineering" alt="Highlights" />
 
@@ -14,7 +14,7 @@
 
 ## 👋 About Me
 
-I lead front-end teams and build **scalable, production-grade web applications**. I own customer-facing products end to end, from requirements and design through release and production support.
+I lead Engineering teams and build **scalable, production-grade web applications**. I own customer-facing products end to end, from requirements and design through release and production support.
 
 - 🏗️ Architecting **micro-frontends** and domain-driven UI systems
 - 🎯 Caring about **pixel accuracy, accessibility, performance** and micro-interactions
